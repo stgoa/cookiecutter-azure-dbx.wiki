@@ -8,4 +8,5 @@ TODO:
   - conf file yaml
   - index url 
 - yglu optional
-- secrets in config 
+- secrets in config
+- optional init script
