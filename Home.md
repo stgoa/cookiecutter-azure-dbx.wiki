@@ -4,7 +4,7 @@ TODO:
 - project description in README
 - drop private pypi option
 - model the private dependencies functioning:
-  - [[tool.poetry.source]]
+  - tool.poetry.source
   - conf file yaml
   - index url 
 - yglu optional
