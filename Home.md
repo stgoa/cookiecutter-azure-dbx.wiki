@@ -10,3 +10,4 @@ TODO:
 - yglu optional
 - secrets in config
 - optional init script
+- pydantic = ">=1.10.0,<2.0.0"
