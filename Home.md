@@ -14,3 +14,4 @@ TODO:
 - multitask
 - argparser + get current run id
 - test in databricks
+- pydantic argparser
