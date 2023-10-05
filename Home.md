@@ -11,3 +11,6 @@ TODO:
 - secrets in config
 - optional init script
 - pydantic = ">=1.10.0,<2.0.0"
+- multitask
+- argparser + get current run id
+- test in databricks
