@@ -15,3 +15,6 @@ TODO:
 - argparser + get current run id
 - test in databricks
 - pydantic argparser
+- dbx updte to >=0.8.12
+- db cli to 0.17.7
+- lock to dockerfile
