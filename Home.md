@@ -7,10 +7,10 @@ TODO:
   - tool.poetry.source
   - conf file yaml
   - index url 
-- yglu optional
+- yglu optional ❌ (this is a good feature)
 - secrets in config
-- optional init script
-- pydantic = ">=1.10.0,<2.0.0"  
+- optional init script ❌ (this is a good feature)
+- pydantic = ">=1.10.0,<2.0.0"  ✅ 
 - multitask 
 - optional name for the sample task
 - argparser + get current run id ✅ 
