@@ -18,4 +18,9 @@ TODO:
 - pydantic argparser  ✅ 
 - dbx updte to >=0.8.12 ✅ 
 - db cli to 0.17.7 ✅ 
-- lock to dockerfile ✅ 
+- lock to dockerfile ✅
+- # noqa in colorama import
+-
+[tool.bandit.assert_used]
+skips = ['*_test.py', '*/test_*.py']
+ 
