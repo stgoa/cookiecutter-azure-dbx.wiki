@@ -20,8 +20,8 @@ TODO:
 - db cli to 0.17.7 ✅ 
 - lock to dockerfile ✅
 - # noqa in colorama import
-- 
-```[tool.bandit.assert_used]
+```bash
+[tool.bandit.assert_used]
 skips = ['*_test.py', '*/test_*.py']
 ```
 - dev_deploy.sh file
