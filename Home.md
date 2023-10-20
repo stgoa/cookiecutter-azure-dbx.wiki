@@ -25,4 +25,5 @@ TODO:
 skips = ['*_test.py', '*/test_*.py']
 ```
 - dev_deploy.sh file
+- drop the setup.py file
  
