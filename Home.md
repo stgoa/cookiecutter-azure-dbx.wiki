@@ -27,5 +27,5 @@ skips = ['*_test.py', '*/test_*.py']
 - dev_deploy.sh file
 - db host in .sh file
 - drop the setup.py file
-
+- init_project_settings()
  
