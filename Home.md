@@ -25,7 +25,10 @@ TODO:
 skips = ['*_test.py', '*/test_*.py']
 ```
 - dev_deploy.sh file
-- db host in .sh file
+  - source .env
+  - export DATABRICKS_HOST=$DATABRICKS_HOST
+  - export DATABRICKS_TOKEN=$DATABRICKS_TOKEN
+  - check
 - drop the setup.py file
 - init_project_settings()
  
