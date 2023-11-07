@@ -31,4 +31,7 @@ skips = ['*_test.py', '*/test_*.py']
   - check
 - drop the setup.py file
 - init_project_settings()
+- named_parameters:
+    - conf-file: "file:fuse://conf/tasks/opt_report_task_config.yml"
+    - env: !? $.env
  
